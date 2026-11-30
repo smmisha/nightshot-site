@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+<defs><radialGradient id="aOrb" cx="0.38" cy="0.3" r="0.8"><stop offset="0" stop-color="#c8f4ff"/><stop offset="0.45" stop-color="#36b0ee"/><stop offset="1" stop-color="#0b4f86"/></radialGradient><linearGradient id="aGloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.85"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient><mask id="moon"><rect width="100" height="100" fill="#000"/><circle cx="50" cy="52" r="24" fill="#fff"/><circle cx="62" cy="42" r="20" fill="#000"/></mask></defs>
+<circle cx="50" cy="50" r="46" fill="url(#aOrb)"/>
+<circle cx="50" cy="50" r="46" fill="none" stroke="#0b4f86" stroke-width="1.5" stroke-opacity="0.5"/>
+<rect width="100" height="100" fill="#ffffff" mask="url(#moon)"/>
+<path d="M24 36V26h10M66 26h10v10M76 64v10H66M34 74H24V64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="50" cy="26" rx="34" ry="18" fill="url(#aGloss)"/>
+</svg>

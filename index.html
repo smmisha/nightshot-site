@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NightShot Screenshot — скриншоты, аннотации и локальный OCR для Windows</title>
+  <meta name="description" content="Бесплатная утилита для Windows 10/11: быстрые скриншоты из трея, 11 инструментов аннотаций, длинные снимки с обрезкой и офлайн-OCR без отправки в облако.">
+  <meta name="theme-color" content="#071833">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NightShot Screenshot — Windows Screenshot &amp; Local OCR">
+  <meta property="og:description" content="Capture regions, annotate with arrows/blur/mosaic, extract text with on-device OCR, and capture scrolling pages on Windows 10/11.">
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Перейти к содержимому</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img src="./assets/favicon.svg" width="32" height="32" alt="" aria-hidden="true">
+        <span>NightShot</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#showcase" data-i18n="navScreens">Скриншоты</a>
+        <a href="#features" data-i18n="navFeatures">Возможности</a>
+        <a href="#shortcuts" data-i18n="navKeys">Клавиши</a>
+        <a href="#privacy" data-i18n="navPrivacy">Приватность</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang-btn="ru" aria-pressed="true">RU</button>
+          <button type="button" class="lang-btn" data-lang-btn="uk" aria-pressed="false">УКР</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="pill-kicker" data-i18n="kicker">Windows 10 / 11 · Бесплатно · Без аккаунта</p>
+          <h1 data-i18n="heroTitle">Скриншоты, аннотации и локальный OCR без облака</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Лёгкая утилита в трее Windows: выделите область, добавьте стрелки или размытие, скопируйте текст прямо со снимка на вашем устройстве или снимите длинную страницу целиком.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-aqua" href="https://apps.microsoft.com/detail/9p3n5z97sqll" target="_blank" rel="noopener noreferrer" data-i18n="ctaStore">Скачать в Microsoft Store</a>
+            <a class="btn btn-glass" href="ms-windows-store://pdp/?productid=9p3n5z97sqll" data-i18n="ctaApp">Открыть в приложении Store</a>
+          </div>
+          <ul class="hero-facts">
+            <li><i class="dot" aria-hidden="true"></i><span data-i18n="fact1">~37 МБ</span></li>
+            <li><i class="dot" aria-hidden="true"></i><span data-i18n="fact2">Локальный OCR (Windows + PaddleOCR)</span></li>
+            <li><i class="dot" aria-hidden="true"></i><span data-i18n="fact3">10 языков интерфейса</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual glass-card">
+          <img id="heroShot" src="./assets/shots/ru-RU/01-overlay.png" alt="NightShot Screenshot overlay interface" width="1504" height="846">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="showcase">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="showTitle">Всё под рукой в одном захвате</h2>
+          <p data-i18n="showLead">Переключайте сценарии и смотрите реальный интерфейс на выбранном языке.</p>
+        </div>
+
+        <div class="shot-tabs" role="tablist" aria-label="Screenshots">
+          <button type="button" role="tab" class="shot-tab" data-shot-tab="01-overlay.png" aria-selected="true" data-i18n="tab1">1. Снимок и пометки</button>
+          <button type="button" role="tab" class="shot-tab" data-shot-tab="02-live-text.png" aria-selected="false" data-i18n="tab2">2. Живой текст (OCR)</button>
+          <button type="button" role="tab" class="shot-tab" data-shot-tab="03-longshot.png" aria-selected="false" data-i18n="tab3">3. Длинный снимок</button>
+          <button type="button" role="tab" class="shot-tab" data-shot-tab="04-history.png" aria-selected="false" data-i18n="tab4">4. История (40)</button>
+          <button type="button" role="tab" class="shot-tab" data-shot-tab="05-settings.png" aria-selected="false" data-i18n="tab5">5. Настройки</button>
+        </div>
+
+        <div class="shot-stage glass-card">
+          <img id="stageShot" src="./assets/shots/ru-RU/01-overlay.png" alt="NightShot Screenshot feature preview" width="1504" height="846">
+          <p class="shot-caption" id="shotCaption" data-i18n="cap1">Быстрое выделение области с лупой 13×13, стрелками, текстом, размытием и мозаикой.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="featTitle">Ключевые возможности</h2>
+          <p data-i18n="featLead">Без регистрации, рекламы и отправки ваших снимков на сторонние серверы распознавания.</p>
+        </div>
+
+        <div class="feat-grid">
+          <article class="glass-card feat-card">
+            <span class="feat-badge">Live Text · OCR</span>
+            <h3 data-i18n="f1Title">Распознавание текста на устройстве</h3>
+            <p data-i18n="f1Body">Выделяйте отдельные буквы, слова и строки на снимке через Ctrl+T. Работает на базе Windows OCR или опциональных офлайн-моделей PaddleOCR (RU, UK, EN + латиница).</p>
+          </article>
+
+          <article class="glass-card feat-card">
+            <span class="feat-badge">11 Tools</span>
+            <h3 data-i18n="f2Title">Аннотации и скрытие лишнего</h3>
+            <p data-i18n="f2Body">Стрелки, линии, фигуры, маркер, нумерация шагов, редактируемый текст, а также размытие и мозаика для скрытия токенов, паролей и личных данных.</p>
+          </article>
+
+          <article class="glass-card feat-card">
+            <span class="feat-badge">Longshot · Ctrl+G</span>
+            <h3 data-i18n="f3Title">Длинные скриншоты с кропом</h3>
+            <p data-i18n="f3Body">Захват прокручиваемых окон и страниц с предпросмотром склейки и точной обрезкой по координатам до сохранения или копирования в буфер.</p>
+          </article>
+
+          <article class="glass-card feat-card">
+            <span class="feat-badge">History · 40 PNG</span>
+            <h3 data-i18n="f4Title">Локальная история и темы</h3>
+            <p data-i18n="f4Body">Хранение до 40 последних снимков локально на ПК, светлая/тёмная/авто тема Aero, три размера панелей и настраиваемая папка автосохранения.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="shortcuts">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="keyTitle">Главные горячие клавиши</h2>
+          <p data-i18n="keyLead">Всё управление доступно с клавиатуры в любой раскладке (по физическим кодам клавиш).</p>
+        </div>
+
+        <div class="keys-grid glass-card">
+          <div class="key-row"><kbd>Ctrl+Shift+4</kbd><span data-i18n="k1">Вызов снимка (настраивается в Настройках)</span></div>
+          <div class="key-row"><kbd>Ctrl+C</kbd><span data-i18n="k2">Скопировать снимок или выделенный текст в буфер</span></div>
+          <div class="key-row"><kbd>Ctrl+T</kbd><span data-i18n="k3">Включить Live Text (распознавание текста)</span></div>
+          <div class="key-row"><kbd>Ctrl+G</kbd><span data-i18n="k4">Запустить длинный скролл-снимок</span></div>
+          <div class="key-row"><kbd>Ctrl+S / Ctrl+P</kbd><span data-i18n="k5">Сохранить PNG в файл или отправить на печать</span></div>
+          <div class="key-row"><kbd>Ctrl+U / F1</kbd><span data-i18n="k6">Публичная ссылка (с подтверждением) · Справка</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <div class="container">
+        <div class="priv-split">
+          <article class="glass-card feat-card">
+            <span class="feat-badge">Local-First</span>
+            <h3 data-i18n="p1Title">Приватность и контроль отправки</h3>
+            <p data-i18n="p1Body">Снимки, история и распознавание текста остаются на вашем ПК. Загрузка на x0.at — строго опциональная и защищена подтверждением (или отключается в настройках).</p>
+            <a class="inline-link" href="https://smmisha.github.io/nightshot-privacy/" target="_blank" rel="noopener noreferrer" data-i18n="p1Link">Политика конфиденциальности →</a>
+          </article>
+
+          <article class="glass-card feat-card">
+            <span class="feat-badge">Windows 10 / 11</span>
+            <h3 data-i18n="p2Title">Требования и поддержка</h3>
+            <p data-i18n="p2Body">Работает на Windows 10 (19041+) и Windows 11 x64. Требует Microsoft Edge WebView2 Runtime (обычно уже встроен в систему).</p>
+            <a class="inline-link" href="mailto:studymishaforever@aol.com" data-i18n="p2Link">Написать в поддержку (studymishaforever@aol.com) →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footCopy">NightShot Screenshot · Разработчик socialmediamisha</span>
+      <div class="footer-links">
+        <a href="https://apps.microsoft.com/detail/9p3n5z97sqll" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
+        <a href="https://smmisha.github.io/nightshot-privacy/" target="_blank" rel="noopener noreferrer" data-i18n="navPrivacy">Приватность</a>
+        <a href="mailto:studymishaforever@aol.com">Email</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
